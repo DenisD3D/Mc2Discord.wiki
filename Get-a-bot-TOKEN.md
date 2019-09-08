@@ -1,0 +1,24 @@
+# 1 : Create a new application
+<img src="https://user-images.githubusercontent.com/35769613/64487663-32ddb100-d235-11e9-933a-54e441b8427f.png" width="950">
+First step to create your new BaseBot you need to go on <a href="https://discordapp.com/developers/applications/">discord developers website</a> <b>1</b> and create a new application <b>2</b>.
+
+# 2 : Name your Bot
+<img src="https://user-images.githubusercontent.com/35769613/64487664-32ddb100-d235-11e9-9f58-e401cbbce516.png" width="950">
+Second step is to name your application <b>3</b>. This name will be the display name of your bot but you can modify it later.
+
+# 3 : Define your Bot Profile Picture
+<img src="https://user-images.githubusercontent.com/35769613/64487665-33764780-d235-11e9-92e4-b82992cdd31b.png" width="950">
+This  step is optional. You can define your bot profile picture <b>4</b>. It will be displayed eveywhere your bot is, so choose a good one but you can change of course change it later.
+
+# 4 : Create a Bot account
+<img src="https://user-images.githubusercontent.com/35769613/64487667-33764780-d235-11e9-9d11-1c89bc9c04eb.png" width="950">
+You have created an application but you haven't any user account for your bot. You need one to make your bot interact with chat or appear in list. Go under "Bot" <b>5</b> and then "Add Bot" <b>6</b>
+
+# 5 : Bot visibility
+<img src="https://user-images.githubusercontent.com/35769613/64487662-32ddb100-d235-11e9-8f7e-ce51da633cbd.png" width="950">
+In this page, the "Public bot" boolean <b>7</b> define who can invite your bot to his guild. If checked (default) only you can add the bot to a new guild. It's a great option if you wan't a custom bot for your server but not if you project to have your bot in thousand of server.
+
+
+# 6 : Bot's Client ID
+<img src="https://user-images.githubusercontent.com/35769613/64487668-33764780-d235-11e9-9e3d-f5b87548679f.png" width="950">
+Congratulation you have successfully created your bot. You can find your bot token in "bot". Just copy/past it under the botToken field in the config.
