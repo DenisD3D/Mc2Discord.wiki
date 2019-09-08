@@ -20,5 +20,4 @@ In this page, the "Public bot" boolean <b>7</b> define who can invite your bot t
 
 
 # 6 : Bot's Client ID
-<img src="https://user-images.githubusercontent.com/35769613/64487668-33764780-d235-11e9-9e3d-f5b87548679f.png" width="950">
 Congratulation you have successfully created your bot. You can find your bot token in "bot". Just copy/past it under the botToken field in the config.
