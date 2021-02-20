@@ -1,3 +1,5 @@
+A token is like the password of an discord account but for bot. With this key your bot can login on discord. **You should never share it**. Someone that have it can do whatever he want we the account of your bot (ban member, ping everyone...). The `/minecraft2discord upload` command remove it from the config before (replaced by VALID, INVALID or EMPTY).
+
 # 1 : Create a new application
 <img src="https://user-images.githubusercontent.com/35769613/64487663-32ddb100-d235-11e9-933a-54e441b8427f.png" width="950">
 First step to create your new BaseBot you need to go on <a href="https://discordapp.com/developers/applications/">discord developers website</a> <b>1</b> and create a new application <b>2</b>.
