@@ -24,8 +24,3 @@ In this page, the "Public bot" boolean <b>7</b> define who can invite your bot t
 # 6 : Get the token
 <img src="https://user-images.githubusercontent.com/35769613/108604217-d4ff4380-73ac-11eb-9e0a-c7da02da980d.png" width="950">
 Congratulation you have successfully created your bot. You can now copy your bot token in the token field in the config. If one day you leak your token, you can always regenerate it with the `Regenerate` button. It will invalidate the previous one.
-
-# 7 : Invite your bot
-The way to invite discord bot on a server is a bit different than a classic discord account. Minecraft2Discord provide an easy way to do it.
-First restart the Discord bot with `/minecraft2discord restart` it will reload the configuration file.
-Then execute the `/minecraft2discord invite` command and open the link. It is set to give your bot only the required permission (Your bot need will not be Administrator but will have some permission like Managing webhook that is used to send chat message)  
