@@ -1,3 +1,5 @@
+# Minecraft2Discord Wiki
+
   * [Getting Started](https://github.com/DenisD3D/Minecraft2Discord/wiki)
     * [Discord Token](https://github.com/DenisD3D/Minecraft2Discord/wiki/Discord-token)
     * [Discord Ids](https://github.com/DenisD3D/Minecraft2Discord/wiki/Discord-ids)
