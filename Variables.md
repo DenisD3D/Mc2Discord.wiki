@@ -4,7 +4,7 @@ The variables are grouped. It is specified above the field wich group are availa
 
 The following table list all the available variables :
  
-| **Variable** | **Description** |
+| **Variables** | **Descriptions** |
 | --- | --- |
 | **Global variables** |  |
 | - `${online_players}` | The number of player currently connected to the server |
@@ -25,5 +25,12 @@ The following table list all the available variables :
 | - `${advancement_description}` | The description of the advancement |
 | - `${advancement_display_text}` | The advancement display text |
 | - `${advancement_path}` | The minecraft internal advancement name |
+| **Death variables** |  |
+| - `${death_message}` | The complete death message |
+| - `${death_damage_type}` | The type of damage that killed the player (usefull for emoji) |
+| - `${death_combat_duration}` | The duration of the combat |
+| - `${death_attacker_name}` | The name of the killer (name of a mob or another player) |
+| - `${death_attacker_health}` | The amount of health remaining to the killer |
+
 
 Still in writing, more comming soon
