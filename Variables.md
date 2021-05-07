@@ -15,7 +15,7 @@ The following table list all the available variables :
 | - `${server_hostname}` | The hostname of the server |
 | - `${server_port}` | The port of the server |
 | - `${now!FORMAT}` | The current datetime with `FORMAT` a valid date time format eg : `yyyy/MM/dd HH:mm:ss` |
-| - `${uptime@FORMAT}` | The time elapsed since the server started with `FORMAT` a valid date time format eg : `HH:mm:ss` |
+| - `${uptime@FORMAT}` | The time since the server started with `FORMAT` a valid date time format eg : `HH:mm:ss` |
 | **Player variables** |  |
 | - `${player_name}` | The player account name |
 | - `${player_display_name}` | The player name displayed ingame (with preffix, suffix, team, ...) |
