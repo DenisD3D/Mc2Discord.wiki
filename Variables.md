@@ -31,6 +31,17 @@ The following table list all the available variables :
 | - `${death_combat_duration}` | The duration of the combat |
 | - `${death_attacker_name}` | The name of the killer (name of a mob or another player) |
 | - `${death_attacker_health}` | The amount of health remaining to the killer |
-
-
-Still in writing, more comming soon
+| **Message variable** |  |
+| - `${message}` | The content to send |
+| **Discord member variables** |  |
+| - `${member_name}` | The name of the member account |
+| - `${member_discriminator}` | The discriminator of the member account (#0000) |
+| - `${member_tag}` | The name + the discirminator (AccountName#0000) |
+| - `${member_nickname}` | The nickname of the member on the current discord server |
+| - `${member_avatar_url}` | The URL of the profile picture of the member |
+| **Logging variables** |  |
+| - `${log_logger_name}` | The name of the logger |
+| - `${log_thread_name}` | The name of the thread the log is comming from |
+| - `${log_time!FORMAT}` | The datetime the log was sent with `FORMAT` a valid date time format eg : `HH:mm:ss` |
+| - `${log_level}` | The logging level of the log (INFO, WARN, DEBUG, ...) |
+| - `${log_message}` | The message contained in the log |
