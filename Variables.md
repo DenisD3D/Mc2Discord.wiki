@@ -20,5 +20,10 @@ The following table list all the available variables :
 | - `${player_name}` | The player account name |
 | - `${player_display_name}` | The player name displayed ingame (with preffix, suffix, team, ...) |
 | - `${player_uuid}` | The player uuid (usefull for the avatar api) |
+| **Advancement variables** |  |
+| - `${advancement_title}` | The title of the advancement |
+| - `${advancement_description}` | The description of the advancement |
+| - `${advancement_display_text}` | The advancement display text |
+| - `${advancement_path}` | The minecraft internal advancement name |
 
-
+Still in writing, more comming soon
