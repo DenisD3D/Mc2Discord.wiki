@@ -1,5 +1,5 @@
 Each discord Server/Channel/Member has an unique id.
-Minecraft2Discord use channels ids to identify the channel (or Member) you want to use.
+Mc2Discord use channels ids to identify the channel (or Member) you want to use.
 Discord ids isn't something secret like token. Everyone can access it.
 
 \
