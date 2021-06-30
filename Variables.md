@@ -1,4 +1,4 @@
-With Minecraft2Discord you can use some variable to make messages adapte to the context.
+With Mc2Discord you can use some variable to make messages adapte to the context.
 Eg : If you want the name of the player to be displayed in the join message you will use the ${player_name} variable. When the message is sent it will be replaced by the name of the player (`${player_display_name} joined the game` become `Superman joined the game`).
 The variables are grouped. It is specified above the field wich group are available inside.
 
