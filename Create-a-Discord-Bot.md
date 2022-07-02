@@ -1,7 +1,7 @@
 Mc2Discord need a Discord Bot account to work (account with `BOT` next to the name). To create one, follow theses steps:
 
 ### 1: Create a new application
-| <img width="10000" height="1"> ![1](https://img.shields.io/badge/-1-FF0000) Go to <a href="https://discord.com/developers/applications/">discord developers portal</a> <br> ![2](https://img.shields.io/badge/-2-FF0000) Create a new application <br> ![3](https://img.shields.io/badge/-3-FF0000) Give your application a name. It will appear in your member list <br> ![4](https://img.shields.io/badge/-4-FF0000) Confirm the creation | <img width="30000" height="1"> <img src="https://user-images.githubusercontent.com/35769613/177001803-c6e00880-c107-4c28-a87d-14a594b703ad.png" width="100%"> |
+| <img width="10000" height="1"> ![1](https://img.shields.io/badge/-1-FF0000) Go to <a href="https://discord.com/developers/applications/">discord developers portal</a> <br> ![2](https://img.shields.io/badge/-2-FF0000) Create a new application <br> ![3](https://img.shields.io/badge/-3-FF0000) Give your application a name. It will appear in your member list <br> ![4](https://img.shields.io/badge/-4-FF0000) Confirm the creation | <img width="20000" height="1"> <img src="https://user-images.githubusercontent.com/35769613/177001803-c6e00880-c107-4c28-a87d-14a594b703ad.png" width="100%"> |
 |:--|---|
 
 
