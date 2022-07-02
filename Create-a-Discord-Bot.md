@@ -1,26 +1,21 @@
-A token is like the password of an discord account but for bot. With this key your bot can login on discord. **You should never share it**. Someone that have it can do whatever he want we the account of your bot (ban member, ping everyone...). The `/mc2discord upload` command remove it from the config before (replaced by VALID, INVALID or EMPTY).
+Mc2Discord need a Discord Bot account to work (account with `BOT` next to the name). To create one, follow theses steps:
 
-# 1 : Create a new application
-<img src="https://user-images.githubusercontent.com/35769613/64487663-32ddb100-d235-11e9-933a-54e441b8427f.png" width="950">
-First step to create your new BaseBot you need to go on <a href="https://discordapp.com/developers/applications/">discord developers website</a> <b>1</b> and create a new application <b>2</b>.
-
-# 2 : Name your Bot
-<img src="https://user-images.githubusercontent.com/35769613/64487664-32ddb100-d235-11e9-9f58-e401cbbce516.png" width="950">
-Second step is to name your application <b>3</b>. This name will be the display name of your bot but you can modify it later.
-
-# 3 : Define your Bot Profile Picture
-<img src="https://user-images.githubusercontent.com/35769613/64487665-33764780-d235-11e9-92e4-b82992cdd31b.png" width="950">
-This  step is optional. You can define your bot profile picture <b>4</b>. It will be displayed eveywhere your bot is, so choose a good one but you can change of course change it later.
-
-# 4 : Create a Bot account
-<img src="https://user-images.githubusercontent.com/35769613/64487667-33764780-d235-11e9-9d11-1c89bc9c04eb.png" width="950">
-You have created an application but you haven't any user account for your bot. You need one to make your bot interact with chat or appear in list. Go under "Bot" <b>5</b> and then "Add Bot" <b>6</b>
-
-# 5 : Bot visibility
-<img src="https://user-images.githubusercontent.com/35769613/64487662-32ddb100-d235-11e9-8f7e-ce51da633cbd.png" width="950">
-In this page, the "Public bot" boolean <b>7</b> define who can invite your bot to his guild. If checked (default) only you can add the bot to a new guild. It's a great option if you wan't a custom bot for your server but not if you project to have your bot in thousand of server.
+### 1: Create a new application
+| <img width="1000" height="1"> ![1](https://img.shields.io/badge/-1-FF0000) Go to <a href="https://discord.com/developers/applications/">discord developers portal</a> <br> ![2](https://img.shields.io/badge/-2-FF0000) Create a new application <br> ![3](https://img.shields.io/badge/-3-FF0000) Give your application a name. It will appear in your member list <br> ![4](https://img.shields.io/badge/-4-FF0000) Confirm the creation | <img width="2000" height="1"> <img src="https://user-images.githubusercontent.com/35769613/177001803-c6e00880-c107-4c28-a87d-14a594b703ad.png" width="100%"> |
+|:--|---|
 
 
-# 6 : Get the token
-<img src="https://user-images.githubusercontent.com/35769613/108604217-d4ff4380-73ac-11eb-9e0a-c7da02da980d.png" width="950">
-Congratulation you have successfully created your bot. You can now copy your bot token in the token field in the config. If one day you leak your token, you can always regenerate it with the `Regenerate` button. It will invalidate the previous one.
+### 2: Give a profile picture to your Bot
+| <img width="1000" height="1"> ![1](https://img.shields.io/badge/-1-FF0000) Set the Bot profile picture <br> ![2](https://img.shields.io/badge/-2-FF0000) (Optional) Set the Bot About Me section <br> ![3](https://img.shields.io/badge/-3-FF0000) Apply the change <br> ![4](https://img.shields.io/badge/-4-FF0000) Open the `Bot` menu | <img width="2000" height="1"> <img src="https://user-images.githubusercontent.com/35769613/177009383-d0d91c7d-f207-4532-88e4-992cc996d690.png"> |
+|:--|---|
+
+### 3: Transform the application in Bot account
+| <img width="1000" height="1"> ![1](https://img.shields.io/badge/-1-FF0000) Add a Bot account to the application <br> ![2](https://img.shields.io/badge/-2-FF0000) Confirm the creation | <img width="2000" height="1"> <img src="https://user-images.githubusercontent.com/35769613/177010117-2885bbf2-c206-4382-be06-8d02055d003e.png"> |
+|:--|---|
+
+### 4: Configure the Bot
+| <img width="1000" height="1"> ![1](https://img.shields.io/badge/-1-FF0000) (Optional) Disable `Public Bot` so only you can invite your Bot to new server <br> ![2](https://img.shields.io/badge/-2-FF0000) (Optional) If you use Account linking, you need to enable Server Member Intent to enjoy all features <br> ![3](https://img.shields.io/badge/-3-FF0000) Enable Message Content Intent <br> ![4](https://img.shields.io/badge/-4-FF0000) Apply the changes <br> ![5](https://img.shields.io/badge/-5-FF0000) Reset the Bot token | <img width="2000" height="1"> <img src="https://user-images.githubusercontent.com/35769613/177011183-dc3958a3-7804-495c-9e1c-d3bdd88b7264.png"> |
+|:--|---|
+
+### 5: Get the bot token
+Click copy button. This bit of text is what you want to past in the config file.
