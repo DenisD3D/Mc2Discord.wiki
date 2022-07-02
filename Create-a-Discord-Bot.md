@@ -18,4 +18,5 @@ Mc2Discord need a Discord Bot account to work (account with `BOT` next to the na
 |:--|---|
 
 ### 5: Get the bot token
-Click copy button. This bit of text is what you want to past in the config file.
+| <img width="10000" height="1"> ![1](https://img.shields.io/badge/-1-FF0000) Copy the Bot token. This is the string you where searching. <br> <br> :warning: A token is equivalent to a password: Never share it! Anyone with it can connect as the bot! | <img width="30000" height="1"> <img src="https://user-images.githubusercontent.com/35769613/177012619-7239c6ed-f242-4a81-b734-b9e7780f95a3.png"> |
+|:--|---|
