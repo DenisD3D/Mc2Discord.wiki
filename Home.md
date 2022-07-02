@@ -9,7 +9,7 @@ or
 
 b. (Re)Start your Minercaft server. The configuration file for the mod will be generated in the config folder (`/<server_directory>/config/mc2discord.toml`)
 
-c. Create a new discord bot and get its token (login information but for a bot). The steps are detailed here: [Create a Discord Bot](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-token)
+c. Create a new discord bot and get its token (login information but for a bot). The steps are detailed here: [Create a Discord Bot](https://github.com/DenisD3D/Mc2Discord/wiki/Create-a-Discord-Bot)
 
 d. Open the configuration file (`/<server_directory>/config/mc2discord.toml`). Under the `[General]` section, find the `token` field. Past the token from the previous step between the quotes. Eg: (This sample token has been revoked, never share yours. It's like a password!)
 ```toml
