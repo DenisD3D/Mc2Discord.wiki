@@ -3,7 +3,7 @@
   * [Getting Started](https://github.com/DenisD3D/Mc2Discord/wiki#getting-started)
   * [Advanced configuration](https://github.com/DenisD3D/Mc2Discord/wiki#advanced-configuration)
   * Tutorials:
-    * [Create a Discord Bot](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-token)
+    * [Create a Discord Bot](https://github.com/DenisD3D/Mc2Discord/wiki/Create-a-Discord-Bot)
     * [Get a Discord id](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)
   * [Variables list](https://github.com/DenisD3D/Minecraft2Discord/wiki/Variables)
 
