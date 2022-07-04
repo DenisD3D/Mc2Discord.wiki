@@ -17,7 +17,7 @@ d. Open the configuration file (`/<server_directory>/config/mc2discord.toml`). U
     token = "NjM0ODIxOTg1NDUyNjg3MzYw.G9Orx_.ZskjE7uOpjHc6bw93AoRz3dHXkV-hQS7rjldp4"
 ```
 
-e. Bellow, in the `[Channels]` section, find the `[[Channels.Channel]]` block. It configure one discord channel. Get the id of the discord channel where you want Minercaft message to be relayed ([How to get a discord id](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)). Then paste it in the `id` field. Eg:
+e. Bellow, in the `[Channels]` section, find the `[[Channels.Channel]]` block. It configure one discord channel. Get the ID of the discord channel where you want Minercaft message to be relayed ([How to get a discord ID](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)). Then paste it in the `id` field. Eg:
 ```toml
 [Channels]
     [[Channels.Channel]]
@@ -38,7 +38,7 @@ After editing: `/mc2discord restart` to apply the change
 
 ### Use Minecraft commands on discord
 Mc2Discord allow usage of all Minercaft commands from discord. You must configure permissions before using them.
-In the configuration file, find the `[Commands]` section. Each `[[Commands.Command]]` block set the permission if one discord member or role. You can duplicate the whole block to add a new permission. For each block, set the id to the discord id of the member or of the role you want to assign the permission to ([How to get a discord id](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)). Then, you can list the command you want to give access in `commands` and/or give a Minecraft permission level. Eg:
+In the configuration file, find the `[Commands]` section. Each `[[Commands.Command]]` block set the permission if one discord member or role. You can duplicate the whole block to add a new permission. For each block, set `id` to the discord id of the member or of the role you want to assign the permission to ([How to get a discord ID](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)). Then, you can list the command you want to give access in `commands` and/or give a Minecraft permission level. Eg:
 ```toml
 [Commands]
     [[Commands.Command]]
@@ -55,7 +55,7 @@ In the configuration file, find the `[Commands]` section. Each `[[Commands.Comma
 ```
 
 ### Add a logs channel
-With Mc2Discord you can forward server logs to a discord channel (except in 1.12.2). You need to decalre a new channel that subscribe to `log` message type. You may also want to have access to command in that channel `by subscribing to `command`. Eg: (Don't forget to replace `id` by your own channel id)
+With Mc2Discord you can forward server logs to a discord channel (except in 1.12.2). You need to decalre a new channel that subscribe to `log` message type. You may also want to have access to command in that channel `by subscribing to `command`. Eg: (Don't forget to replace `id` by your own channel ID)
 ```toml
 [[Channels.Channel]]
     id = 123456789123456789
