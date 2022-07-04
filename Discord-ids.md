@@ -15,21 +15,18 @@ Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike 
 
 ℹ️ You have enabled the `Copy ID` button
 
-<br>
 
 #### Get a Channel ID
 ![1](https://img.shields.io/badge/-1-FF0000) Right click the channel
 
 ![2](https://img.shields.io/badge/-2-FF0000) Click `Copy ID`
 
-<br>
 
 #### Get a Member ID
 ![1](https://img.shields.io/badge/-1-FF0000) Right click a Member
 
 ![2](https://img.shields.io/badge/-2-FF0000) Click `Copy ID`
 
-<br>
 
 #### Get a Role ID
 ![1](https://img.shields.io/badge/-1-FF0000) Click any member with the role in the Member list
@@ -38,7 +35,6 @@ Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike 
 
 ![3](https://img.shields.io/badge/-3-FF0000) Click `Copy ID`
 
-<br>
 
 #### Get an Emote ID
 ![1](https://img.shields.io/badge/-1-FF0000) Write a message with your emote
@@ -47,7 +43,6 @@ Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike 
 
 ![3](https://img.shields.io/badge/-3-FF0000) Send the message. The ID is only the number
 
-<br>
 
 ℹ️ You can use thoses values in the configuration file
 
