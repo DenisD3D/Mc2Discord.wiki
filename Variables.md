@@ -1,8 +1,6 @@
-With Mc2Discord you can use some variable to make messages adapte to the context.
-Eg : If you want the name of the player to be displayed in the join message you will use the ${player_name} variable. When the message is sent it will be replaced by the name of the player (`${player_display_name} joined the game` become `Superman joined the game`).
-The variables are grouped. It is specified above the field wich group are available inside.
+Mc2Discord provide a few variables you can use to make messages dynamic.
+Eg : If you want the player name to be displayed in a message, you can use the ${player_display_name} variable. It will then be replaced (`${player_display_name} joined the game` become `Superman joined the game`). The variables available for a field are written in the comment.
 
-The following table list all the available variables :
  
 | **Variables** | **Descriptions** |
 | --- | --- |
@@ -21,7 +19,7 @@ The following table list all the available variables :
 | **Player variables** |  |
 | - `${player_name}` | The player account name |
 | - `${player_display_name}` | The player name displayed ingame (with preffix, suffix, team, ...) |
-| - `${player_uuid}` | The player uuid (usefull for the avatar api) |
+| - `${player_uuid}` | The player uuid (usefull for avatar api) |
 | | |
 | **Advancement variables** |  |
 | - `${advancement_title}` | The title of the advancement |
