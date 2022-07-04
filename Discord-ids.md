@@ -1,15 +1,60 @@
 Each discord Server/Channel/Member has an unique id.
-Mc2Discord use channels ids to identify the channel (or Member) you want to use.
-Discord ids isn't something secret like token. Everyone can access it.
+Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike name, id's are unique and will never change so it's perfect to use in configuration file
 
-\
-There is two way to get a Channel id :
-- With [discord developper mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) enabled : Right click any channel and use the Copy ID button.
 
-- Without developper mode : tag any channel (eg : `#ingame-chat`) and add a backslash `\` in front (`\#ingame-chat`). Send the message. The id of the channel is the number in the middle of your message : ~<#~**777192760355979264**~>~
+### How to get a Discord id:
+<img src="https://user-images.githubusercontent.com/35769613/177129746-931733b9-0c8b-493e-816a-c0bcd8efa8c8.png" align="right" width="65%">
 
-\
-To get the id of a Member you can :
- - With [discord developper mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) enabled : Right click a Member and use the Copy ID button.
+#### Enable Developer mode
 
- - Without developper mode : tag any member (eg : `@Superman#1234`) and add a backslash `\` in front (`\@Superman#1234`). Send the message. The id of the member is the number in the middle of your message : ~<@~**398486141843800074**~>~
+![1](https://img.shields.io/badge/-1-FF0000) Go to Settings ⚙️
+
+![2](https://img.shields.io/badge/-2-FF0000) Go to `Advanced`
+
+![3](https://img.shields.io/badge/-3-FF0000) Toggle `Developer mode`.
+
+ℹ️ You have enabled the `Copy ID` button
+
+<br>
+
+#### Get a Channel ID
+![1](https://img.shields.io/badge/-1-FF0000) Right click the channel
+
+![2](https://img.shields.io/badge/-2-FF0000) Click `Copy ID`
+
+<br>
+
+#### Get a Member ID
+![1](https://img.shields.io/badge/-1-FF0000) Right click a Member
+
+![2](https://img.shields.io/badge/-2-FF0000) Click `Copy ID`
+
+<br>
+
+#### Get a Role ID
+![1](https://img.shields.io/badge/-1-FF0000) Click any member with the role in the Member list
+
+![2](https://img.shields.io/badge/-2-FF0000) Right click the role
+
+![3](https://img.shields.io/badge/-3-FF0000) Click `Copy ID`
+
+<br>
+
+#### Get an Emote ID
+![1](https://img.shields.io/badge/-1-FF0000) Write a message with your emote
+
+![2](https://img.shields.io/badge/-2-FF0000) Add a backslash `\` before the emote
+
+![3](https://img.shields.io/badge/-3-FF0000) Send the message. The ID is only the number
+
+<br>
+
+ℹ️ You can use thoses values in the configuration file
+
+ℹ️ If you want to add a mention in a message (config or ingame) use the following:
+ * Member: <@MEMBER_ID> 
+ * Role: <@&ROLE_ID> 
+ * Channel: <#CHANNEL_ID> 
+ * Emote: <:EMOTE_NAME:EMOTE_ID>
+
+<br clear="right"/>
