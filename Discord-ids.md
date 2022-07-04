@@ -43,6 +43,8 @@ Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike 
 
 ![3](https://img.shields.io/badge/-3-FF0000) Send the message. The ID is only the number
 
+<br clear="right"/>
+<br>
 
 ℹ️ You can use thoses values in the configuration file
 
@@ -51,5 +53,3 @@ Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike 
  * Role: <@&ROLE_ID> 
  * Channel: <#CHANNEL_ID> 
  * Emote: <:EMOTE_NAME:EMOTE_ID>
-
-<br clear="right"/>
