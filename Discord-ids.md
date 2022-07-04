@@ -3,7 +3,6 @@ Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike 
 
 
 ### How to get a Discord id:
-<br>
 <img src="https://user-images.githubusercontent.com/35769613/177129746-931733b9-0c8b-493e-816a-c0bcd8efa8c8.png" align="right" width="65%">
 
 #### Enable Developer mode
