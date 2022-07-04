@@ -1,8 +1,8 @@
 Each discord Server/Channel/Member has an unique id.
-Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike name, id's are unique and will never change so it's perfect to use in configuration file
+Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike name, id's are unique and will never change.
 
 
-### How to get a Discord id:
+## How to get a Discord ID:
 <img src="https://user-images.githubusercontent.com/35769613/177129746-931733b9-0c8b-493e-816a-c0bcd8efa8c8.png" align="right" width="65%">
 
 #### Enable Developer mode
@@ -13,8 +13,9 @@ Mc2Discord (and other programm) use thoses to identify Discord elements. Unlike 
 
 ![3](https://img.shields.io/badge/-3-FF0000) Toggle `Developer mode`.
 
-ℹ️ You have enabled the `Copy ID` button
+ℹ️ You now have enabled the `Copy ID` button
 
+<br>
 
 #### Get a Channel ID
 ![1](https://img.shields.io/badge/-1-FF0000) Right click the channel
