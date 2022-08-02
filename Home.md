@@ -31,3 +31,5 @@ f. Editing in the configuration is done. Reload the configuration with the `/mc2
 g. The bot is still not on your discord. The `/mc2discord invite` command will generate an invitation link for your bot with all the required permission. Open the link, select the discord server where is the channel you used at step e. and keep all checkboxes ticked. The bot should now appear on your discord server member list.
 
 h. 🎉 Mc2Discord is fully fonctional. You can customize the behavior in the rest of config file. Use the `/mc2discord restart` when you're done editing to apply the change.
+
+Want more configuration? Take a look to the [Advanced Configuration](https://github.com/DenisD3D/Mc2Discord/wiki/Advanced-Configuration) page.
