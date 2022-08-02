@@ -1,7 +1,8 @@
 # Minecraft2Discord
 ### Wiki
-  * [Getting Started](https://github.com/DenisD3D/Mc2Discord/wiki#getting-started)
-  * [Advanced configuration](https://github.com/DenisD3D/Mc2Discord/wiki#advanced-configuration)
+  * [Getting Started](https://github.com/DenisD3D/Mc2Discord/wiki)
+  * [Advanced configuration](https://github.com/DenisD3D/Mc2Discord/wiki/Advanced-Configuration)
+  * [Developers](https://github.com/DenisD3D/Mc2Discord/wiki/Developers)
   * Tutorials:
     * [Create a Discord Bot](https://github.com/DenisD3D/Mc2Discord/wiki/Create-a-Discord-Bot)
     * [Get a Discord ID](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)
