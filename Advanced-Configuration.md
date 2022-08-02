@@ -1,5 +1,3 @@
-
-## Advanced configuration
 Configuratiion file location: `/<server_directory>/config/mc2discord.toml`
 After editing: `/mc2discord restart` to apply the change
 
