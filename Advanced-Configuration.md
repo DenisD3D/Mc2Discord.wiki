@@ -1,5 +1,5 @@
-Configuratiion file location: `/<server_directory>/config/mc2discord.toml`
-After editing: `/mc2discord restart` to apply the change
+Configuratiion file location: `/<server_directory>/config/mc2discord.toml` \
+After editing: use `/mc2discord restart` to apply the change
 
 ### Use Minecraft commands on discord
 Mc2Discord allow usage of all Minercaft commands from discord. You must configure permissions before using them.
