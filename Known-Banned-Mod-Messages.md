@@ -1,0 +1,2 @@
+### [Quark](https://www.curseforge.com/minecraft/mc-mods/quark)
+Shared items may be sent twice in chat. You need to ban `vazkii.quark.content.management.module.ItemSharingModule` for the second message to disappear
