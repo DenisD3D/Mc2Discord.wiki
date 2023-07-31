@@ -37,7 +37,7 @@ Mc2Discord need a Discord Bot account to work (account with `BOT` next to the na
 
 ![1](https://img.shields.io/badge/-1-FF0000) (Optional) Disable `Public Bot` so only you can invite your Bot to new server
 
-![2](https://img.shields.io/badge/-2-FF0000) (Optional) If you use Account linking, you need to enable Server Member Intent to enjoy all features
+![2](https://img.shields.io/badge/-2-FF0000) Enable Server Member Intent
 
 ![3](https://img.shields.io/badge/-3-FF0000) Enable Message Content Intent
 
