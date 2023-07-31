@@ -7,17 +7,17 @@ a. Download the latest version of the mod from [![Curseforge page](https://img.s
 or
 [![Modrinth page](https://img.shields.io/static/v1?color=5da545&label=Modrinth&message=Download&style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMSAxMSIgd2lkdGg9IjE0LjY2NyIgaGVpZ2h0PSIxNC42NjciICB4bWxuczp2PSJodHRwczovL3ZlY3RhLmlvL25hbm8iPjxkZWZzPjxjbGlwUGF0aCBpZD0iQSI+PHBhdGggZD0iTTAgMGgxMXYxMUgweiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNBKSI+PHBhdGggZD0iTTEuMzA5IDcuODU3YTQuNjQgNC42NCAwIDAgMS0uNDYxLTEuMDYzSDBDLjU5MSA5LjIwNiAyLjc5NiAxMSA1LjQyMiAxMWMxLjk4MSAwIDMuNzIyLTEuMDIgNC43MTEtMi41NTZoMGwtLjc1LS4zNDVjLS44NTQgMS4yNjEtMi4zMSAyLjA5Mi0zLjk2MSAyLjA5MmE0Ljc4IDQuNzggMCAwIDEtMy4wMDUtMS4wNTVsMS44MDktMS40NzQuOTg0Ljg0NyAxLjkwNS0xLjAwM0w4LjE3NCA1LjgybC0uMzg0LS43ODYtMS4xMTYuNjM1LS41MTYuNjk0LS42MjYuMjM2LS44NzMtLjM4N2gwbC0uMjEzLS45MS4zNTUtLjU2Ljc4Ny0uMzcuODQ1LS45NTktLjcwMi0uNTEtMS44NzQuNzEzLTEuMzYyIDEuNjUxLjY0NSAxLjA5OC0xLjgzMSAxLjQ5MnptOS42MTQtMS40NEE1LjQ0IDUuNDQgMCAwIDAgMTEgNS41QzExIDIuNDY0IDguNTAxIDAgNS40MjIgMCAyLjc5NiAwIC41OTEgMS43OTQgMCA0LjIwNmguODQ4QzEuNDE5IDIuMjQ1IDMuMjUyLjgwOSA1LjQyMi44MDljMi42MjYgMCA0Ljc1OCAyLjEwMiA0Ljc1OCA0LjY5MSAwIC4xOS0uMDEyLjM3Ni0uMDM0LjU2bC43NzcuMzU3aDB6IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9IiM1ZGE0MjYiLz48L2c+PC9zdmc+)](https://modrinth.com/mod/mc2discord) and place it in the mods folder (`/<server_directory>/mods/`).
 
-b. (Re)Start your Minercaft server. The configuration file for the mod will be generated in the config folder (`/<server_directory>/config/mc2discord.toml`)
+b. Start your Minercaft server. The configuration file for the mod will be generated in the config folder (`/<server_directory>/config/mc2discord.toml`)
 
-c. Create a new discord bot and get its token (login information but for a bot). The steps are detailed here: [Create a Discord Bot](https://github.com/DenisD3D/Mc2Discord/wiki/Create-a-Discord-Bot)
+c. Create a new Discord bot account and copy its token (≈ password for a bot). Step by step guide: [Create a Discord Bot](https://github.com/DenisD3D/Mc2Discord/wiki/Create-a-Discord-Bot)
 
-d. Open the configuration file (`/<server_directory>/config/mc2discord.toml`). Under the `[General]` section, find the `token` field. Past the token from the previous step between the quotes. Eg: (This sample token has been revoked, never share yours. It's like a password!)
+d. Open the configuration file (`/<server_directory>/config/mc2discord.toml`). Under the `[General]` section, find the `token` field. Past the token from the previous step between the quotes. Eg: (Sample token, never share yours. It's like a password!)
 ```toml
 [General]
     token = "NjM0ODIxOTg1NDUyNjg3MzYw.G9Orx_.ZskjE7uOpjHc6bw93AoRz3dHXkV-hQS7rjldp4"
 ```
 
-e. Bellow, in the `[Channels]` section, find the `[[Channels.Channel]]` block. It configure one discord channel. Get the ID of the discord channel where you want Minercaft message to be relayed ([How to get a discord ID](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)). Then paste it in the `id` field. Eg:
+e. Under the `[Channels]` section, find the `[[Channels.Channel]]` block. Copy the Discord channel ID ([How to get a Discord ID](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)) where Minecraft message will be relayed and paste it in the `id` field. Eg:
 ```toml
 [Channels]
     [[Channels.Channel]]
@@ -26,10 +26,9 @@ e. Bellow, in the `[Channels]` section, find the `[[Channels.Channel]]` block. I
         mode = "WEBHOOK"
 ```
 
-f. Editing in the configuration is done. Reload the configuration with the `/mc2discord restart` command.
+f. Configuration is complete. Reload it with the `/mc2discord restart` command to apply the change.
 
-g. The bot is still not on your discord. The `/mc2discord invite` command will generate an invitation link for your bot with all the required permission. Open the link, select the discord server where is the channel you used at step e. and keep all checkboxes ticked. The bot should now appear on your discord server member list.
+g. Add the bot created in step c. on your Discord server with the `/mc2discord invite` command. Open the given link, select your Discord server and keep all checkboxes ticked. The bot should now appear on your Discord server member list.
 
-h. 🎉 Mc2Discord is fully fonctional. You can customize the behavior in the rest of config file. Use the `/mc2discord restart` when you're done editing to apply the change.
 
-Want more configuration? Take a look to the [Advanced Configuration](https://github.com/DenisD3D/Mc2Discord/wiki/Advanced-Configuration) page.
+Want more customization? Take a look to the [Advanced Configuration](https://github.com/DenisD3D/Mc2Discord/wiki/Advanced-Configuration) page. Use the `/mc2discord restart` when you're done editing to apply the change.
