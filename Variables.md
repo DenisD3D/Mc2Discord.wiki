@@ -11,8 +11,8 @@ Eg : If you want the player name to be displayed in a message, you can use the $
 | - `${mc_version}` | The Minecraft version of the server |
 | - `${server_hostname}` | The hostname of the server |
 | - `${server_port}` | The port of the server |
-| - `${now|FORMAT}` | The current datetime with `FORMAT` a valid date time format eg : `yyyy/MM/dd HH:mm:ss` |
-| - `${uptime|FORMAT}` | The time since the server started with `FORMAT` a valid date time format eg : `HH:mm:ss` |
+| - `${now\|FORMAT}` | The current datetime with `FORMAT` a valid date time format eg : `yyyy/MM/dd HH:mm:ss` |
+| - `${uptime\|FORMAT}` | The time since the server started with `FORMAT` a valid date time format eg : `HH:mm:ss` |
 | - `${bot_name}` | The Discord bot name |
 | - `${bot_discriminator}` | The Discord bot discriminator |
 | - `${bot_id}` | The Discord bot ID |
@@ -63,7 +63,7 @@ Eg : If you want the player name to be displayed in a message, you can use the $
 | --- | --- |
 | - `${log_logger_name}` | The name of the logger |
 | - `${log_thread_name}` | The name of the thread the log is comming from |
-| - `${log_time|FORMAT}` | The datetime the log was sent with `FORMAT` a valid date time format eg : `HH:mm:ss` |
+| - `${log_time\|FORMAT}` | The datetime the log was sent with `FORMAT` a valid date time format eg : `HH:mm:ss` |
 | - `${log_level}` | The logging level of the log (INFO, WARN, DEBUG, ...) |
 | - `${log_message}` | The message contained in the log |
 
