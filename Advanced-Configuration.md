@@ -1,7 +1,7 @@
 Configuration file location: `/<server_directory>/config/mc2discord.toml` \
 After editing: use `/mc2discord restart` to apply the change
 
-### Use Minecraft commands on discord
+## Use Minecraft commands on discord
 Mc2Discord enables to use all Minecraft commands from Discord.
 Under the `[Commands]` section, One `[[Commands.Permission]]` block set permission for one Discord member or role. Duplicate it as you see fit. Set `id` to the Discord member or role ID ([How to get a discord ID](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)) that match the permission (id = 0 ⇔ apply to everyone). Then, you can list accessible commands in `commands` and/or give access to a Minecraft permission level. Eg:
 ```toml
@@ -19,7 +19,7 @@ Under the `[Commands]` section, One `[[Commands.Permission]]` block set permissi
         permission_level = 4
 ```
 
-### Add a logs channel
+## Add a logs channel
 Mc2Discord enables forwarding server logs to a discord channel (except in 1.12.2). In a channel block, subscribe to `logs` message type. Eg:
 ```toml
 [[Channels.Channel]]
@@ -28,7 +28,7 @@ Mc2Discord enables forwarding server logs to a discord channel (except in 1.12.2
     mode = "WEBHOOK"
 ```
 
-### Enable account linking
+## Enable account linking
 With account linking you can know which Discord account belong to which player, give/require role on Discord to players, whitelist to members on your Discord. To enable account linking set `account_linking` to `true` under the `[Features]` section. Then, reload the config with `/mc2discord restart` to generate the new part of the config. You should now have the `[Account]` section. Set guild_id to your Discord server ID ([How to get a discord ID](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)). You also need to enable the SERVER_MEMBERS_INTENT on your Discord bot page for all features to work properly ([How to enable the SERVER_MEMBERS_INTENT](https://github.com/DenisD3D/Mc2Discord/wiki/Create-a-Discord-Bot#4-configure-the-bot)). Eg:
 ```toml
 [Account]
@@ -40,14 +40,14 @@ With account linking you can know which Discord account belong to which player, 
         roles_id_to_give = [560085616315072512]   # this role will be given to linked players (eg: Player role)
 ```
 
-### Add colors (and other formatting) to in-game messages
+## Add colors (and other formatting) to in-game messages
 You can format in-game messages using the [Minecraft formatting variables](https://github.com/DenisD3D/Mc2Discord/wiki/Variables#formatting). They work the same way as other variables. Eg:
 ```toml
 minecraft_chat_format = "<${color_start|#FF0000}Discord${color_end} - ${color_start|top_role}${member_display_name}${color_end}> ${bold_start}${reply}${message}${bold_end}"
 ```
 ![Chat formatting](https://github.com/DenisD3D/Mc2Discord/assets/35769613/05de939f-ebf4-4345-8966-ba92017927da)
 
-### Add random messages
+## Add random messages
 By replacing a message by an array of string, the mod will randomly pick one message to send. Eg:
 ```toml
 start = ["The server has started", "Server is up, let's start playing!", "Who is it ? It's the server!"]
