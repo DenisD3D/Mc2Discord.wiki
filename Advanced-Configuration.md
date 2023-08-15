@@ -46,3 +46,10 @@ You can format in-game messages using the [Minecraft formatting variables](https
 minecraft_chat_format = "<${color_start|#FF0000}Discord${color_end} - ${color_start|top_role}${member_display_name}${color_end}> ${bold_start}${reply}${message}${bold_end}"
 ```
 ![Chat formatting](https://github.com/DenisD3D/Mc2Discord/assets/35769613/05de939f-ebf4-4345-8966-ba92017927da)
+
+### Add random messages
+By replacing a message by an array of string, the mod will randomly pick one message to send. Eg:
+```toml
+start = ["The server has started", "Server is up, let's start playing!", "Who is it ? It's the server!"]
+```
+This may be used in all fields under `[Messages]` and `[Account.Messages]`. It may also be used for Presence and Status messages
