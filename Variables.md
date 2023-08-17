@@ -51,10 +51,10 @@ Eg : If you want the player name to be displayed in a message, you can use the $
 ### Discord member variables
 | **Variables** | **Descriptions** |
 | --- | --- |
-| - `${member_name}` | The name of the member account |
-| - `${member_discriminator}` | The discriminator of the member account (#0000) |
-| - `${member_tag}` | The name + the discirminator (AccountName#0000) |
-| - `${member_nickname}` | The nickname of the member on the current discord server |
+| - `${member_display_name}` | The name of that the member appear with on the Discord server |
+| - `${member_global_name}` | The member global display name |
+| - `${member_username}` | The member @username |
+| - `${member_nickname}` | The nickname of the member on the Discord server |
 | - `${member_avatar_url}` | The URL of the profile picture of the member |
 | - `${member_top_role_color}` | The hex color of the top Discord top role (color of the Member) |
 
