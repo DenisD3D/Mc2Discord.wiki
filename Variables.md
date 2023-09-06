@@ -1,6 +1,8 @@
 Mc2Discord provide a few variables you can use to make messages dynamic.
 Eg : If you want the player name to be displayed in a message, you can use the ${player_display_name} variable. It will then be replaced (`${player_display_name} joined the game` become `Superman joined the game`). The variables available for a field are written in the comment.
 
+This page is for Mc2Discord 4.x, if you are using 3.x see: [Variables for 3.x](https://github.com/DenisD3D/Mc2Discord/wiki/Variables/60bf634a3736b7105d7e932522f4567c5a8d6108)
+
 ### Global variables
 | **Variables** | **Descriptions** |
 | --- | --- |
