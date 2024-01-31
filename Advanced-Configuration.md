@@ -26,7 +26,7 @@ Mc2Discord enables forwarding server logs to a discord channel (except in 1.12.2
 ```toml
 [[Channels.Channel]]
     id = 123456789123456789
-    subscriptions = ["log", "command"]
+    subscriptions = ["logs", "command"]
     mode = "WEBHOOK"
 ```
 
