@@ -8,17 +8,18 @@ Mc2Discord enables to use all Minecraft commands from Discord.
 Under the `[Commands]` section, One `[[Commands.Permission]]` block set permission for one Discord member or role. Duplicate it as you see fit. Set `id` to the Discord member or role ID ([How to get a discord ID](https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)) that match the permission (id = 0 ⇔ apply to everyone). Then, you can list accessible commands in `commands` and/or give access to a Minecraft permission level. Eg:
 ```toml
 [Commands]
-    # Give permission to everyone use all basic command + /help + /list + /weather clear
+    # 
     [[Commands.Permission]]
         id = 0
         commands = ["help", "list", "weather clear"]
         permission_level = 1
+        comment = "Give permission to everyone use all basic command + /help + /list + /weather clear"
     
-    # Give permission to 398486141843800074 to use all OP commands
     [[Commands.Permission]]
         id = 398486141843800074
         commands = []
         permission_level = 4
+        comment = "Give permission to 398486141843800074 to use all OP commands"
 ```
 
 ## Add a logs channel
