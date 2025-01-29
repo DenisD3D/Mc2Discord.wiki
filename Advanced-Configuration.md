@@ -20,6 +20,7 @@ Under the `[Commands]` section, One `[[Commands.Permission]]` block set permissi
         permission_level = 4
         comment = "Give permission to 398486141843800074 to use all OP commands"
 ```
+<ins>/!\\</ins> To avoid conflict with Discord slash commands, the default prefix for commands is `!`. this means you need to use `!help` instead of `/help`
 
 ## Add a logs channel
 Mc2Discord enables forwarding server logs to a discord channel (except in 1.12.2). In a channel block, subscribe to `logs` message type. Eg:
