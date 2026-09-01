@@ -56,3 +56,7 @@ By replacing a message by an array of string, the mod will randomly pick one mes
 start = ["The server has started", "Server is up, let's start playing!", "Who is it ? It's the server!"]
 ```
 This may be used in all fields under `[Messages]` and `[Account.Messages]`. It may also be used for Presence and Status messages
+
+
+## Proxy support
+If you need to use a proxy, Mc2Discord will inherit the JVM standard proxy properties provided to the Minecraft server. See [Java Networking and Proxies](https://docs.oracle.com/javase/8/docs/technotes/guides/net/proxies.html).
