@@ -6,18 +6,23 @@ This page is for Mc2Discord 4.x, if you are using 3.x see: [Variables for 3.x](h
 ### Global variables
 | **Variables** | **Descriptions** |
 | --- | --- |
-| - `${online_players}` | The number of player currently connected to the server |
-| - `${max_players}` | The number of slots on the server |
-| - `${unique_players}` | The number of unique players who have joined the server |
-| - `${motd}` | The motd of the server |
-| - `${mc_version}` | The Minecraft version of the server |
-| - `${server_hostname}` | The hostname of the server |
-| - `${server_port}` | The port of the server |
-| - `${now\|FORMAT}` | The current datetime with `FORMAT` a valid date time format eg : `yyyy/MM/dd HH:mm:ss` |
-| - `${uptime\|FORMAT}` | The time since the server started with `FORMAT` a valid date time format eg : `HH:mm:ss` |
-| - `${bot_name}` | The Discord bot name |
-| - `${bot_discriminator}` | The Discord bot discriminator |
-| - `${bot_id}` | The Discord bot ID |
+| - `${online_players}` | Number of player currently connected to the server |
+| - `${max_players}` | Number of slots on the server |
+| - `${unique_players}` | Number of unique players who have joined the server |
+| - `${motd}` | Server motd |
+| - `${mc_version}` | Minecraft version of the server |
+| - `${mod_loader}` | ModLoader used by the server (Forge, NeoForge or Fabric)
+| - `${mod_loader_version}` | ModLoader version |
+| - `${mod_count}` | Number of mods installed on the server |
+| - `${server_hostname}` | Server hostname |
+| - `${server_port}` | Server port |
+| - `${tps}` | Server TPS (Ticks Per Second) |
+| - `${mspt}` | Server MSPT (Milliseconds Per Tick) |
+| - `${now\|FORMAT}` | Current datetime with `FORMAT` a valid date time format eg : `yyyy/MM/dd HH:mm:ss` |
+| - `${uptime\|FORMAT}` | Time since the server started with `FORMAT` a valid date time format eg : `HH:mm:ss` |
+| - `${bot_name}` | Discord bot name |
+| - `${bot_discriminator}` | Discord bot discriminator |
+| - `${bot_id}` | Discord bot ID |
 | - `${bot_display_name}` | Mc2Discord display name |
 | - `${bot_avatar_url}` | Mc2Discord display avatar |
 
