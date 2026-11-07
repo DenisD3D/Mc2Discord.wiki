@@ -24,15 +24,7 @@ Mc2Discord need a Discord Bot account to work (account with `BOT` next to the na
 ![4](https://img.shields.io/badge/-4-FF0000) Open the `Bot` menu
 <br clear="right"/>
 
-### 3: Transform the application in Bot account
-<img src="https://user-images.githubusercontent.com/35769613/177010117-2885bbf2-c206-4382-be06-8d02055d003e.png" align="right" width="65%">
-
-![1](https://img.shields.io/badge/-1-FF0000) Add a Bot account to the application
-
-![2](https://img.shields.io/badge/-2-FF0000) Confirm the creation
-<br clear="right"/>
-
-### 4: Configure the Bot
+### 3: Configure the Bot
 <img src="https://user-images.githubusercontent.com/35769613/177011183-dc3958a3-7804-495c-9e1c-d3bdd88b7264.png" align="right" width="65%">
 
 ![1](https://img.shields.io/badge/-1-FF0000) **Enable** `Public Bot` (not like the picture :wink:)
@@ -46,7 +38,7 @@ Mc2Discord need a Discord Bot account to work (account with `BOT` next to the na
 ![5](https://img.shields.io/badge/-5-FF0000) Reset the Bot token
 <br clear="right"/>
 
-### 5: Get the bot token
+### 4: Get the bot token
 <img src="https://user-images.githubusercontent.com/35769613/177012619-7239c6ed-f242-4a81-b734-b9e7780f95a3.png" align="right" width="65%">
 
 ![1](https://img.shields.io/badge/-1-FF0000) Copy the Bot token. This is what you need to paste in the config file. 
