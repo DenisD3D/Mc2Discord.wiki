@@ -1,7 +1,7 @@
 `mc2discord.toml` file as it is generated the first time :
 ```toml
-# Set language for this configuration file. Delete the rest of the file to update. Thanks to the translators: Morty#0273 (ru_ru), PixelVoxel#4327 (ko_kr), thearchy.helios (zh_cn)
-# Supported languages: en_us, fr_fr, ru_ru, ko_kr, zh_cn
+# Set language for this configuration file. Delete the rest of the file to update. Thanks to the translators: Morty#0273 (ru_ru), PixelVoxel#4327 (ko_kr), thearchy.helios (zh_cn), Axolotl Agatsuma (tr_tr), Veenx67 (pt_br)
+# Supported languages: en_us, fr_fr, ru_ru, ko_kr, zh_cn, tr_tr, pt_br
 lang = "en_us"
 
 # Mc2Discord configuration file
@@ -23,14 +23,15 @@ lang = "en_us"
 # Channels configuration
 # One [[Channels.Channel]] block should be created per Discord channel you want to setup
 [Channels]
-
 	[[Channels.Channel]]
 		# Id of the Discord channel to send messages in (see: https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)
 		id = 0
-		# List of messages types to send that will be sent in this channel. Available values: "info", "chat", "command", "logs"  ("info" is equivalent adding "server_start", "server_stop", "player_connect", "player_disconnect", "player_death", "player_advancement")
+		# List of messages types to send that will be sent in this channel. Available values: "info", "chat", "command", "logs", "account_linking" ("info" is equivalent to adding "server_start", "server_stop", "player_connect", "player_disconnect", "player_death", "player_advancement")
 		subscriptions = ["info", "chat", "command"]
 		# Messages format in this channel. Available values: WEBHOOK, PLAIN_TEXT, EMBED
 		mode = "WEBHOOK"
+		# If true, messages sent in this channel will not trigger push or desktop notifications (like @silent in the Discord client)
+		silent = false
 
 # Messages content configuration
 # Variables (${xxx}) are replaced by corresponding values (see complete list of variables: https://github.com/DenisD3D/Mc2Discord/wiki/Variables)
@@ -51,11 +52,12 @@ lang = "en_us"
 
 # Commands configuration
 [Commands]
-	# Prefix before each command. Minecraft default one is '/' (eg : /help)
+	# Deprecated: Prefix for plain text commands (eg: with '!', '!help' will run Minecraft '/help' command). The /mc slash command replace this feature
 	prefix = "!"
 	# If true, commands result are sent in a code block (```result```)
 	use_codeblocks = true
-
+	# If true, the /mc Discord slash command can be used in the channels subscribed to "command", with autocompletion of the Minecraft commands
+	slash_command = true
 	# Commands permissions configuration.
 	# One [[Commands.Permission]] block should be created per Discord channel you want to setup
 	[[Commands.Permission]]
@@ -77,7 +79,6 @@ lang = "en_us"
 # Status channels configuration
 # One [[StatusChannels.Channel]] block should be created per Discord channel you want to setup
 [StatusChannels]
-
 	[[StatusChannels.Channel]]
 		# Id of the Discord channel of which to edit name and topic (see: https://github.com/DenisD3D/Mc2Discord/wiki/Discord-ids)
 		id = 0
@@ -92,10 +93,14 @@ lang = "en_us"
 [Account]
 	# Id of the guild (Discord server)
 	guild_id = 0
+	# If true, players can link their account by sending their code to the bot in a private message
+	# To allow linking in a public channel, add "account_linking" to its subscriptions and update the Messages.link_get_code message
+	allow_private_messages = true
 	# If true, Discord members will be renamed to discord_pseudo_format
 	rename_discord_member = true
 	# Format to rename Discord members in ("player", "member" and "global" variables are available)
-	discord_pseudo_format = "${member_name} (IG: ${player_name})"
+	# Discord nicknames are limited to 32 characters, longer ones are shortened
+	discord_pseudo_format = "${member_global_name} (IG: ${player_name})"
 	# If true, players will be asked to link their account before joining the server (whitelist)
 	force_link = false
 
@@ -103,6 +108,7 @@ lang = "en_us"
 	# "global" variables may be used in any field
 	[Account.Messages]
 		# When a player receive a link code ("${command}" and minecraft formatting variables are available)
+		# Tell where to send the code if it is not in a private message (see allow_private_messages)
 		link_get_code = "To link your account please send ${command} to ${bot_name}#${bot_discriminator} in a private message on Discord"
 		# When a player has successfully linked
 		link_successful = "You have successfully linked your account"
@@ -127,16 +133,18 @@ lang = "en_us"
 
 # Style configuration
 [Style]
-	# Override the bot name in webhook mode ("global" variables are available)
+	# Override the bot name in webhook and embed mode ("global" variables are available)
 	bot_name = ""
-	# Override the bot avatar in webhook mode, must be a valid URL to an image ("global" variables are available)
+	# Override the bot avatar in webhook and embed mode, must be a valid URL to an image ("global" variables are available)
 	bot_avatar = ""
+	# Set the format of the player name appearing next to chat message when using webhook mode ("player" and "global" variables are available)
+	webhook_display_name = "${player_display_name}"
 	# URL used to get players head, must be a valid URL to an image ("player" and "global" variables are available)
-	avatar_api = "https://mc-heads.net/head/${player_uuid}/right"
-	# Format used for messages sent in minecraft chat. ("${reply}", "${attachements}", "member", "message", "global" and minecraft formatting variables are available)
-	minecraft_chat_format = "<Discord - ${member_display_name}> ${reply}${message}"
+	webhook_avatar_api = "https://mc-heads.net/head/${player_uuid}/right"
+	# Format used for messages sent in minecraft chat. ("${reply}", "${attachments}", "member", "message", "global" and minecraft formatting variables are available)
+	minecraft_chat_format = "<Discord - ${member_display_name}> ${reply}${message} ${attachments}"
 	# Replace ${reply} in minecraft_chat_format if the message has a referenced message. ("member" (author of the referenced message) and "global" variables are available).
-	reply_format = "Replying to ${member_nickname}: "
+	reply_format = "Replying to ${member_display_name}: "
 	# Format used for chat messages in PLAIN_TEXT mode ("player", "message" and "global" variables are available)
 	discord_chat_format = "**${player_display_name}**: ${message}"
 	# If true, bot avatar will be shown in the embed for info messages
@@ -147,13 +155,13 @@ lang = "en_us"
 		info = "SUMMER_SKY"
 		chat = "MEDIUM_SEA_GREEN"
 		command = "MEDIUM_SEA_GREEN"
-		log = "SUMMER_SKY"
+		logs = "SUMMER_SKY"
 
 	# Presence configuration
 	[Style.Presence]
 		# Message to display under the bot in the member list on Discord ("global" variables are available)
 		message = "${online_players} / ${max_players} players"
-		# The type of presence (PLAYING, STREAMING, LISTENING, WATCHING, COMPETING)
+		# The type of presence (PLAYING, STREAMING, LISTENING, WATCHING, COMPETING or CUSTOM)
 		type = "PLAYING"
 		# Delay between to update of the channel (in seconds, any value below 610 may cause issues)
 		update = 60
@@ -174,9 +182,10 @@ lang = "en_us"
 	logs_format = "[${log_time|HH:mm:ss}] [${log_thread_name}/${log_level}] [${log_logger_name}]: ${log_message}"
 	# Level for server logs on Discord (supported values: FATAL, ERROR, WARN, INFO, DEBUG, TRACE, ALL)
 	logs_level = "INFO"
+	# List of commands to broadcast to Discord. If absent message will only be sent to Minecraft (supported values: say, me, tellraw)
+	broadcast_commands = ["say", "me", "tellraw"]
 	# If true, any message sent by another mod will be logged to the console (used only for configuration of [[Misc.OtherModMessage]], must be disabled after)
 	verbose_other_mods_messages = false
-
 	# Configuration for messages from others mods
 	# Values may be found on the wiki (https://github.com/DenisD3D/Mc2Discord/wiki/Other-Mods-Messages) or by enabling verbose_other_mods_messages
 	[[Misc.other_mods_messages]]
